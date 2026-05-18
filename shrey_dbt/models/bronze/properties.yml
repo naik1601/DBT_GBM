@@ -1,0 +1,40 @@
+version: 2
+
+models:
+  - name: bronze_dates
+    description: "This model contains the raw data from the dim_dates table in the source schema."
+    config:
+      materialized: view
+
+  - name: bronze_customers
+    description: "This model contains the raw data from the dim_customers table in the source schema."
+    config:
+      materialized: view
+
+  - name: bronze_sales
+    columns:
+        - name: order_id
+          data_test: 
+            - generic_non_negative
+               
+    description: "This model contains the raw data from the dim_sales table in the source schema."
+    config:
+        materialized: view
+    
+
+  -  name: bronze_store
+     columns:
+        - name: store_sk
+          data_test: 
+             - not_null
+             - unique
+        - name: store_name
+          data_test:
+             - accepted_values:
+                argument_name: 
+                  values: ['Megamart Manhattan', 'Megamart Brooklyn', 'Megamart Austin', 'Megamart San Jose']
+                config:
+                  severity: warn
+     description: "This model contains the raw data from the dim_sales table in the source schema."
+     config:
+        materialized: view

@@ -1,0 +1,11 @@
+shrey_dbt:
+  outputs:
+    dev:
+      catalog: dbt_working_dev
+      host: dbc-96899f7f-75c7.cloud.databricks.com
+      http_path: /sql/1.0/warehouses/c782eb33a549ee0d
+      schema: default
+      threads: 1
+      token: dapi4bbd50384d264245503d7c2a7d1b8bb5
+      type: databricks
+  target: dev

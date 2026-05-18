@@ -1,0 +1,24 @@
+version: 2
+
+sources:
+  - name: source
+    database: dbt_working_dev
+    schema: source
+    tables:
+      - name: fact_sales
+        description: "This is the fact_sales table in the source schema."
+
+      - name: fact_returns
+        description: "This is the fact_returns table in the source schema."
+
+      - name: dim_customers
+        description: "This is the dim_customers table in the source schema."
+
+      - name: dim_products
+        description: "This is the dim_products table in the source schema."
+
+      - name: dim_dates
+        description: "This is the dim_dates table in the source schema."
+
+      - name: dim_stores
+        description: "This is the dim_stores table in the source schema."
