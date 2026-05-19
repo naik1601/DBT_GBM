@@ -12,11 +12,11 @@ profile: 'shrey_dbt'
 # The `model-paths` config, for example, states that models in this project can be
 # found in the "models/" directory. You probably won't need to change these!
 model-paths: ["models"]
-analysis-paths: ["analyses"]
+analysis-paths: []
 test-paths: ["tests"]
 seed-paths: ["seeds"]
 macro-paths: ["macros"]
-snapshot-paths: ["snapshots"]
+snapshot-paths: []
 
 clean-targets:         # directories to be removed by `dbt clean`
   - "target"
@@ -38,6 +38,6 @@ models:
 seeds:
   shrey_dbt:
     # Config indicated by + and applies to all files under seeds/
-    bronze:
+    source: 
       +materialized: view
       +quote_columns: true

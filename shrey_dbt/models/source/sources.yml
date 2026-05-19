@@ -11,14 +11,17 @@ sources:
       - name: fact_returns
         description: "This is the fact_returns table in the source schema."
 
-      - name: dim_customers
+      - name: dim_customer
         description: "This is the dim_customers table in the source schema."
 
-      - name: dim_products
+      - name: dim_product
         description: "This is the dim_products table in the source schema."
 
-      - name: dim_dates
+      - name: dim_date_1
         description: "This is the dim_dates table in the source schema."
 
-      - name: dim_stores
+      - name: dim_store
         description: "This is the dim_stores table in the source schema."
+      
+      - name: items
+        description: "This is the items table in the source schema."

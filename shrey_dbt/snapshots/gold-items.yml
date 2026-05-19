@@ -1,0 +1,16 @@
+{% snapshot gold_items_snapshot %}
+
+{{
+    config(
+        target_schema='gold',
+        target_database='dbt_working_dev',
+        unique_key='id',
+        strategy='timestamp',
+        updated_at='updateDate',
+        dbt_valid_to_current="to_date('9999-12-31')"
+    )
+}}
+
+select * from {{ ref('gold_items') }}  -- ← refs your gold model
+
+{% endsnapshot %}

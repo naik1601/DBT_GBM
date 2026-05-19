@@ -1,1 +1,1 @@
-select * from {{ source('source', 'dim_products') }}
+select * from {{ source('source', 'dim_product') }}
